@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snoopy - Página Web</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+
+        header{
+            background-image: url('https://upload.wikimedia.org/wikipedia/en/5/53/Snoopy_Peanuts.png'); width:"600" height:"600">
+
+
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        header h1{
+            background-color: rgba(0,0,0,0.6);
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 50px;
+        }
+
+        header p{
+            background-color: rgba(0,0,0,0.6);
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 22px;
+        }
+
+        nav{
+            background-color: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        section{
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h2{
+            color: #ff9900;
+        }
+
+        p{
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        ul{
+            line-height: 1.8;
+        }
+
+        .galeria{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .galeria img{
+            width: 250px;
+            height: 250px;
+            border-radius: 15px;
+            object-fit: cover;
+            border: 4px solid #ffcc00;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th{
+            background-color: #ffcc00;
+            padding: 10px;
+        }
+
+        td{
+            padding: 10px;
+            text-align: center;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+
+        label{
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, select, textarea{
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        textarea{
+            resize: none;
+        }
+
+        .botones{
+            margin-top: 20px;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #ffcc00;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Snoopy</h1>
+        <p>El perro más famoso y querido de Peanuts</p>
+    </header>
+
+    <nav>
+        <a href="#quien">¿Quién es?</a>
+        <a href="#historia">Historia</a>
+        <a href="#personalidad">Personalidad</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#galeria">Galería</a>
+        <a href="#formulario">Formulario</a>
+    </nav>
+
+    <section id="quien">
+
+        <h2>¿Quién es Snoopy?</h2>
+
+        <p>
+            Snoopy es un personaje ficticio de la famosa historieta 
+            llamada <strong>Peanuts</strong>, creada por el caricaturista 
+            Charles M. Schulz. Snoopy es el perro de Charlie Brown y 
+            apareció por primera vez el 4 de octubre de 1950.Snoopy no es un beagle cualquiera. Es un amante de los libros y escritor. Colecciona arte y es un experto en cerveza de raíz. Además, su imaginación desbordante hace que su vida sea de todo menos ordinaria. Como el As Volador, lucha heroicamente contra el Barón Rojo. Como Joe Cool, es el perro más popular del campus. Pero ninguna aventura imaginaria se compara con una siesta en su caseta, y con despertarse con una merecida cena preparada especialmente para él por el Chico de Cabeza Redonda.
+        </p>
+
+        <p>
+            A lo largo de los años, Snoopy se convirtió en uno de los 
+            personajes animados más populares del mundo gracias a su 
+            personalidad divertida, tierna y muy imaginativa.
+        </p>
+
+        <p>
+            Aunque es un perro, Snoopy actúa muchas veces como una persona. 
+            Camina en dos patas, piensa, sueña y vive aventuras increíbles 
+            en su imaginación.
+        </p>
+
+    </section>
+
+    <section id="historia">
+
+        <h2>Historia de Snoopy</h2>
+
+        <p>
+            Snoopy vive con Charlie Brown y pasa la mayor parte del tiempo 
+            descansando encima de su famosa casita roja. Desde pequeño fue 
+            un perro muy inteligente y creativo.
+        </p>
+
+        <p>
+            En muchas historietas y caricaturas, Snoopy imagina que tiene 
+            distintas profesiones y aventuras. Algunas veces sueña que es:
+        </p>
+
+        <ul>
+            <li>Piloto de avión.</li>
+            <li>Escritor de novelas.</li>
+            <li>Astronauta.</li>
+            <li>Abogado.</li>
+            <li>Detective.</li>
+            <li>Jugador de deportes.</li>
+        </ul>
+
+        <p>
+            Gracias a estas aventuras imaginarias, Snoopy se volvió un 
+            personaje muy especial y diferente a otros perros animados.
+        </p>
+
+    </section>
+
+    <section id="personalidad">
+
+        <h2>Personalidad de Snoopy</h2>
+
+        <p>
+            Snoopy es alegre, divertido, inteligente y muy creativo. 
+            Le encanta dormir, bailar y disfrutar de la comida.Snoopy es un beagle soñador, extrovertido y sumamente imaginativo. Para escapar de la realidad, utiliza su desbordante imaginación para adoptar personalidades alternativas, como el "As de la Aviación" o el estudiante universitario "Joe Cool", mostrando una actitud segura, creativa y leal hacia Charlie Brown
+        </p>
+
+        <p>
+            También es un personaje muy amigable y siempre ayuda a sus amigos. 
+            Su mejor amigo es Woodstock, un pequeño pájaro amarillo que siempre 
+            está con él.
+        </p>
+
+        <p>
+            Snoopy tiene una gran imaginación y nunca se aburre porque siempre 
+            inventa nuevas aventuras. Muchas personas lo quieren porque transmite 
+            felicidad y diversión.
+        </p>
+
+    </section>
+
+    <section id="curiosidades">
+
+        <h2>Curiosidades sobre Snoopy</h2>
+
+        <ul>
+            <li>Snoopy pertenece a la raza Beagle.</li>
+            <li>Su mejor amigo es Woodstock.</li>
+            <li>Le gusta dormir encima de su casita roja.</li>
+            <li>Le encanta bailar cuando está feliz.</li>
+            <li>Es uno de los personajes más famosos del mundo.</li>
+            <li>Aparece en caricaturas, películas y videojuegos.</li>
+            <li>Muchas personas coleccionan peluches y juguetes de Snoopy.</li>
+            <li>Su creador fue Charles M. Schulz.</li>
+            <li>Forma parte de la historieta Peanuts.</li>
+            <li>Es un personaje muy querido por niños y adultos.</li>
+        </ul>
+
+    </section>
+
+    <section>
+
+        <h2>Datos Importantes</h2>
+
+        <table>
+
+            <tr>
+                <th>Dato</th>
+                <th>Información</th>
+            </tr>
+
+            <tr>
+                <td>Nombre</td>
+                <td>Snoopy</td>
+            </tr>
+
+            <tr>
+                <td>Dueño</td>
+                <td>Charlie Brown</td>
+            </tr>
+
+            <tr>
+                <td>Mejor amigo</td>
+                <td>Woodstock</td>
+            </tr>
+
+            <tr>
+                <td>Raza</td>
+                <td>Beagle</td>
+            </tr>
+
+            <tr>
+                <td>Primera aparición</td>
+                <td>1950</td>
+            </tr>
+
+            <tr>
+                <td>Creador</td>
+                <td>Charles M. Schulz</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <section id="galeria">
+
+        <h2>Galería de Snoopy</h2>
+
+        <div class="galeria">
+
+            <img src="https://www.hablemosderelojes.com/uploads/db5142/original/3X/1/d/1df05b6dee6b759f063167eb4636b2354d97c96e.png" width:"300" height:"300">
+
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpVI0SE3nyTYEifaXruAuHrT-AibD-hvmH0Q&s.png" width:"300" height:"300">
+
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY6-F9q58WVSxSRdoHh1cD-2zX2upGOrQH0_1ehTZllw&s.png" width:"300" height:"300">
+
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_VjsCDAhhrj1sJTVY2HoZ_6Te8Q17M67GAQ&s.png" width:"300" height:"300">
+
+
+        </div>
+
+    </section>
+
+   <section id="formulario">
+
+    <h2>Formulario para Fans de Snoopy</h2>
+
+    <form>
+
+        <label>Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre">
+
+        <label>Apellido paterno:</label>
+        <input type="text" placeholder="Apellido paterno">
+
+        <label>Apellido materno:</label>
+        <input type="text" placeholder="Apellido materno">
+
+        <label>Edad:</label>
+        <input type="number" placeholder="Escribe tu edad">
+
+        <label>Sexo:</label>
+        <select>
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Prefiero no decirlo</option>
+        </select>
+
+        <label>Fecha de nacimiento:</label>
+        <input type="date">
+
+        <label>Personaje favorito:</label>
+        <select>
+            <option>Snoopy</option>
+            <option>Charlie Brown</option>
+            <option>Woodstock</option>
+            <option>Lucy</option>
+        </select>
+
+        <label>¿Qué es lo que más te gusta de Snoopy?</label>
+        <select>
+            <option>Su personalidad</option>
+            <option>Sus aventuras</option>
+            <option>Su imaginación</option>
+            <option>Su amistad con Woodstock</option>
+        </select>
+
+        <label>Color favorito:</label>
+        <input type="color">
+
+        <label>¿Te gusta Snoopy?</label>
+
+        <input type="radio" name="gusta"> Sí
+        <input type="radio" name="gusta"> No
+
+        <label>Comentarios:</label>
+
+        <textarea rows="5" placeholder="Escribe un comentario"></textarea>
+
+        <br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</section>
